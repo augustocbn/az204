@@ -1,11 +1,11 @@
 const { BlobServiceClient } = require("@azure/storage-blob");
 
-const conn = "";
+const connectionString = "";
 const containerName = "placas";
 const blobName = "placa1.jpg";
 
 async function main(){
-    const serviceClient = BlobServiceClient.fromConnectionString(conn);
+    const serviceClient = BlobServiceClient.fromConnectionString(connectionString);
     const containerClient = serviceClient.getContainerClient(containerName);
     const blobClient = containerClient.getBlobClient(blobName);
 
