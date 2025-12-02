@@ -1,6 +1,0 @@
-@VideoStreamApi_HostAddress = http://localhost:5172
-
-GET {{VideoStreamApi_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
