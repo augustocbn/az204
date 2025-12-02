@@ -1,7 +1,7 @@
 ﻿using System.Xml;
 using Azure.Data.Tables;
 
-string connectionString = "DefaultEndpointsProtocol=https;AccountName=stgaccountdev001;AccountKey=n3MkLy3IH/VVd5r4xKSJVjfI7MCSl2e0CDok+eF0TAuyXG/L2khTpV5DfWHZZy001+sCSX7N+dCF+AStFqXSug==;EndpointSuffix=core.windows.net";
+string connectionString = "";
 string tableName = "Alunos";
 
 var tableClient = new TableClient(connectionString, tableName);

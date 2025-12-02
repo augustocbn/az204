@@ -1,6 +1,6 @@
 const { QueueClient } = require("@azure/storage-queue");
 
-const connectionString = "DefaultEndpointsProtocol=https;AccountName=stgaccountdev001;AccountKey=n3MkLy3IH/VVd5r4xKSJVjfI7MCSl2e0CDok+eF0TAuyXG/L2khTpV5DfWHZZy001+sCSX7N+dCF+AStFqXSug==;EndpointSuffix=core.windows.net";
+const connectionString = "";
 const queueName = "messages";
 
 async function main(){
