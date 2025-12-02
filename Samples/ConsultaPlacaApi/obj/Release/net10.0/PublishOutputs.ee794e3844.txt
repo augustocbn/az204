@@ -1,0 +1,7 @@
+C:\az-204\ConsultaPlacaApi\bin\Release\net10.0\publish\ConsultaPlacaApi.exe
+C:\az-204\ConsultaPlacaApi\bin\Release\net10.0\publish\appsettings.Development.json
+C:\az-204\ConsultaPlacaApi\bin\Release\net10.0\publish\appsettings.json
+C:\az-204\ConsultaPlacaApi\bin\Release\net10.0\publish\ConsultaPlacaApi.dll
+C:\az-204\ConsultaPlacaApi\bin\Release\net10.0\publish\ConsultaPlacaApi.deps.json
+C:\az-204\ConsultaPlacaApi\bin\Release\net10.0\publish\ConsultaPlacaApi.runtimeconfig.json
+C:\az-204\ConsultaPlacaApi\bin\Release\net10.0\publish\ConsultaPlacaApi.pdb
